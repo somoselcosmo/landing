@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2025 - Feria Tecnológica</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="TechFest 2025: La feria tecnológica para estudiantes y emprendedores. Conferencias, talleres, networking y más. ¡Regístrate ahora!">
+    <meta name="keywords" content="TechFest, tecnología, feria, estudiantes, emprendedores, innovación, conferencias, talleres, networking">
+    <meta name="author" content="Andrés Jaramillo">
+    <meta property="og:title" content="TechFest 2025 - Feria Tecnológica" />
+    <meta property="og:description" content="La feria tecnológica para estudiantes y emprendedores. Conferencias, talleres, networking y más. ¡Regístrate ahora!" />
+    <meta property="og:image" content="img/land.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://techfest2025.com" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <span>TechFest 2025</span>
+            </div>
+                <span class="nav-toggle__bar"></span>
+                <span class="nav-toggle__bar"></span>
+                <span class="nav-toggle__bar"></span>
+            </button>
+            <nav class="header__nav" id="mainNav">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#sobre">Sobre el evento</a></li>
+                    <li><a href="#agenda">Agenda</a></li>
+                    <li><a href="#ponentes">Ponentes</a></li>
+                    <li><a href="#registro">Registro</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero__content">
+                <h1 class="hero__slogan">¡Vive la innovación en TechFest 2025!</h1>
+                <p class="hero__desc">La feria tecnológica para estudiantes y emprendedores donde descubrirás las últimas tendencias, aprenderás de expertos y conectarás con el futuro.</p>
+                <a href="#registro" class="hero__cta">Regístrate ahora</a>
+            </div>
+        </section>
+        <section id="sobre" class="sobre">
+            <div class="container sobre__content">
+                <div class="sobre__texto">
+                    <h2 class="sobre__titulo">Sobre el evento</h2>
+                    <p>TechFest 2025 es la feria tecnológica más importante para estudiantes y emprendedores de la región. Durante dos días, tendrás la oportunidad de asistir a conferencias inspiradoras, talleres prácticos y actividades de networking con líderes de la industria. Descubre las últimas tendencias en innovación, inteligencia artificial, desarrollo de software, robótica y emprendimiento digital. Nuestro objetivo es motivar a los jóvenes a crear, aprender y conectar con el futuro de la tecnología, en un ambiente dinámico y colaborativo. ¡No te pierdas la oportunidad de ser parte de la comunidad que está transformando el mundo!</p>
+                </div>
+                <div class="sobre__imagen">
+                    <img src="./img/land.png" alt="Ilustración TechFest" class="sobre__img" />
+                </div>
+            </div>
+        </section>
+        <section id="agenda" class="agenda">
+            <div class="container">
+                <h2 class="agenda__titulo">Agenda</h2>
+                <div class="agenda__bloques">
+                    <div class="agenda__bloque">
+                        <h3>Conferencias Magistrales</h3>
+                        <p class="agenda__fecha">15 de noviembre de 2025</p>
+                        <ul>
+                            <li>Innovación y futuro tecnológico</li>
+                            <li>Emprendimiento digital</li>
+                            <li>Inteligencia Artificial aplicada</li>
+                        </ul>
+                    </div>
+                    <div class="agenda__bloque">
+                        <h3>Talleres Prácticos</h3>
+                        <p class="agenda__fecha">22 de noviembre de 2025</p>
+                        <ul>
+                            <li>Desarrollo de apps</li>
+                            <li>Robótica educativa</li>
+                            <li>Marketing para startups</li>
+                        </ul>
+                    </div>
+                    <div class="agenda__bloque">
+                        <h3>Networking y Expo</h3>
+                        <p class="agenda__fecha">6 de diciembre de 2025</p>
+                        <ul>
+                            <li>Zona de stands</li>
+                            <li>Espacios de networking</li>
+                            <li>Demostraciones en vivo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="ponentes" class="ponentes">
+            <div class="container">
+                <h2 class="ponentes__titulo">Ponentes</h2>
+                <div class="ponentes__lista">
+                    <div class="ponente">
+                        <img src="./img/1.jpg" alt="Ponente 1" class="ponente__img" />
+                        <span class="ponente__nombre">Dr. Jason Silva</span>
+                    </div>
+                    <div class="ponente">
+                        <img src="./img/2.jpg" alt="Ponente 2" class="ponente__img" />
+                        <span class="ponente__nombre">Ing. Yokoi Kenji</span>
+                    </div>
+                    <div class="ponente">
+                        <img src="./img/3.jpeg" alt="Ponente 3" class="ponente__img" />
+                        <span class="ponente__nombre">Lic. Jesús Calleja</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="registro" class="registro">
+            <div class="container">
+                <h2>Formulario de registro</h2>
+                <form class="registro__form">
+                    <div class="form__grupo">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required pattern=".{2,}" title="Ingresa al menos 2 caracteres">
+                        <span class="form__error">Por favor ingresa tu nombre.</span>
+                    </div>
+                    <div class="form__grupo">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required pattern="[0-9\s\-\+]{7,}" title="Ingresa un teléfono válido">
+                        <span class="form__error">Por favor ingresa un teléfono válido.</span>
+                    </div>
+                    <div class="form__grupo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" required>
+                        <span class="form__error">Por favor ingresa un correo válido.</span>
+                    </div>
+                    <button type="submit" class="form__boton">Enviar</button>
+                    <div id="form-exito" class="form__exito" style="display:none;">¡Registro enviado con éxito! Gracias por participar en TechFest 2025.</div>
+                </form>
+            </div>
+        </section>
+    </main>
+</main>
+    <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__redes">
+                <a href="#" aria-label="Instagram" class="footer__icon">Instagram</a>
+                <a href="#" aria-label="Facebook" class="footer__icon">Facebook</a>
+                <a href="#" aria-label="X" class="footer__icon">X</a>
+            </div>
+            <div class="footer__copy">
+                &copy; 2025 Andrés Jaramillo. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+</body>
+
+
+</body>
+</html>
